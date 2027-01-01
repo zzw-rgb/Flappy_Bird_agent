@@ -11,9 +11,11 @@
 - 模型权重：`*.pt`
 - 曲线图：`*.png`（平均 reward 与 epsilon 衰减）
 
+> **代码来源：** 本项目是跟着 [johnnycode8/dqn_pytorch](https://github.com/johnnycode8/dqn_pytorch)（MIT 许可证，Copyright (c) 2025 johnnycode8）学习时写的，按行比较，约有一半代码与原项目相同。本仓库把 DQN、Double DQN、Dueling DQN 拆成三个目录，补充了中文注释，并附上自己训练的权重、日志和曲线。
+
 ## 环境与依赖
 
-建议 Python 3.10+（仓库内可见 3.10/3.11 的缓存文件）。
+建议 Python 3.10+。
 
 核心依赖（按代码导入项整理）：
 - `torch`
@@ -127,3 +129,7 @@ pip install flappy-bird-gymnasium
 ### 2) GPU 没有生效
 
 大多数脚本会自动选择 `cuda`（若可用）。但 `Deuling_DQN/agent.py` 里当前包含“强制使用 CPU”的一行，如需用 GPU 请删除/注释该行。
+
+## 许可证
+
+使用 [MIT 许可证](LICENSE)，其中保留了原项目的版权声明。
